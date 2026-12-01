@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-28T01:26:42+00:00",
+  "updatedAt": "2026-12-01T08:30:59+00:00",
   "fearGreed": {
-    "value": 25,
+    "value": 29,
     "label": "Frygt",
-    "asof": "2026-11-28",
+    "asof": "2026-12-01",
     "source": "CNN (graphdata)"
   },
   "vix": {
