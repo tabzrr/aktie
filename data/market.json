@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T09:13:13+00:00",
+  "updatedAt": "2026-12-12T09:31:51+00:00",
   "fearGreed": {
     "value": 24,
     "label": "Ekstrem frygt",
-    "asof": "2026-12-11",
+    "asof": "2026-12-12",
     "source": "CNN (graphdata)"
   },
   "vix": {
