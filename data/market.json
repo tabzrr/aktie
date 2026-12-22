@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:32:54+00:00",
+  "updatedAt": "2026-12-22T23:03:57+00:00",
   "fearGreed": {
-    "value": 40,
+    "value": 44,
     "label": "Frygt",
     "asof": "2026-12-22",
     "source": "CNN (graphdata)"
