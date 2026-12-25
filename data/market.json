@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T22:51:56+00:00",
+  "updatedAt": "2026-12-25T22:52:40+00:00",
   "fearGreed": {
     "value": 54,
     "label": "Neutral",
-    "asof": "2026-12-24",
+    "asof": "2026-12-25",
     "source": "CNN (graphdata)"
   },
   "vix": {
